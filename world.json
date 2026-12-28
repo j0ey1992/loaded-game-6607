@@ -1,122 +1,312 @@
 {
   "format": "loaded-studio/1",
-  "title": "Harbour workshop",
-  "slug": "harbour-workshop",
-  "description": "Try the velvet chair or tap the arcade machine, then make the workshop yours.",
-  "mode": "room",
-  "seconds": 90,
-  "points": 25,
+  "title": "Moonlight Bobsleigh",
+  "slug": "moonlight-bobsleigh",
+  "description": "Dodge the ice and ride past the lit lamps. Steer with W and S, or tap the ice where you want to go.",
+  "mode": "custom",
+  "seconds": 150,
+  "points": 50,
   "palette": "midnight",
-  "surface": "plank",
+  "surface": "marble",
   "skyline": true,
   "rows": [
-    "00000000x",
-    "000000000",
-    "000000000",
-    "000000000",
-    "000000000",
-    "000000000",
-    "000000000",
-    "x00000000"
+    "xxxxxxxxx5xxxxxx",
+    "6666555555544444",
+    "6666555555544444",
+    "6666555555544444",
+    "xxxxxxxxx5xxx444",
+    "xxxxxxxx3xxxx444",
+    "2222223333444444",
+    "2222223333444444",
+    "2222223333444444",
+    "222xxxxx3xxxxxxx",
+    "222xxxxxx1xx0xxx",
+    "2222221111000000",
+    "2222221111000000",
+    "2222221111000000",
+    "xxxxxxxxx1xx0xxx"
   ],
   "objects": [
     {
       "id": "start",
       "kind": "spawn",
-      "x": 4,
-      "y": 5,
-      "rot": 4,
-      "name": "Spawn"
-    },
-    {
-      "id": "palm",
-      "kind": "palm",
-      "x": 0,
-      "y": 0,
-      "rot": 4,
-      "name": "Salon palm"
-    },
-    {
-      "id": "light",
-      "kind": "light",
-      "x": 2,
-      "y": 0,
-      "rot": 4,
-      "name": "Garden light",
-      "on": true
-    },
-    {
-      "id": "arcade",
-      "kind": "arcade",
-      "x": 3,
-      "y": 0,
-      "rot": 4,
-      "name": "Arcade cabinet"
-    },
-    {
-      "id": "blue",
-      "kind": "blue",
-      "x": 4,
-      "y": 0,
-      "rot": 4,
-      "name": "Blue arcade"
-    },
-    {
-      "id": "plant",
-      "kind": "plant",
-      "x": 7,
-      "y": 0,
-      "rot": 4,
-      "name": "Green fern"
-    },
-    {
-      "id": "jukebox",
-      "kind": "jukebox",
-      "x": 0,
-      "y": 3,
-      "rot": 2,
-      "name": "Jukebox"
-    },
-    {
-      "id": "other-palm",
-      "kind": "palm",
-      "x": 0,
-      "y": 6,
-      "rot": 4,
-      "name": "Salon palm"
-    },
-    {
-      "id": "lamp",
-      "kind": "lamp",
-      "x": 8,
-      "y": 4,
-      "rot": 4,
-      "name": "Floor lamp",
-      "on": true
-    },
-    {
-      "id": "table",
-      "kind": "table",
-      "x": 6,
+      "x": 1,
       "y": 2,
       "rot": 4,
-      "name": "Coffee table"
+      "name": "Start"
     },
     {
-      "id": "reading-chair",
-      "kind": "model",
+      "id": "rock-1",
+      "kind": "checkpoint",
       "x": 5,
+      "y": 2,
+      "rot": 4,
+      "name": "Snowy boulder"
+    },
+    {
+      "id": "ice-2",
+      "kind": "checkpoint",
+      "x": 7,
       "y": 3,
       "rot": 4,
-      "name": "Velvet reading chair",
-      "model": "velvet",
-      "width": 1,
-      "depth": 1,
-      "height": 1.3,
-      "solid": true,
-      "seatHeight": 0.56
+      "name": "Ice spikes"
+    },
+    {
+      "id": "log-3",
+      "kind": "checkpoint",
+      "x": 13,
+      "y": 4,
+      "rot": 4,
+      "name": "Fallen pine"
+    },
+    {
+      "id": "ice-4",
+      "kind": "checkpoint",
+      "x": 15,
+      "y": 4,
+      "rot": 4,
+      "name": "Ice spikes"
+    },
+    {
+      "id": "rock-5",
+      "kind": "checkpoint",
+      "x": 11,
+      "y": 7,
+      "rot": 4,
+      "name": "Snowy boulder"
+    },
+    {
+      "id": "ice-6",
+      "kind": "checkpoint",
+      "x": 11,
+      "y": 6,
+      "rot": 4,
+      "name": "Ice spikes"
+    },
+    {
+      "id": "log-7",
+      "kind": "checkpoint",
+      "x": 4,
+      "y": 8,
+      "rot": 4,
+      "name": "Fallen pine"
+    },
+    {
+      "id": "rock-8",
+      "kind": "checkpoint",
+      "x": 4,
+      "y": 6,
+      "rot": 4,
+      "name": "Snowy boulder"
+    },
+    {
+      "id": "ice-9",
+      "kind": "checkpoint",
+      "x": 0,
+      "y": 9,
+      "rot": 4,
+      "name": "Ice spikes"
+    },
+    {
+      "id": "rock-10",
+      "kind": "checkpoint",
+      "x": 2,
+      "y": 10,
+      "rot": 4,
+      "name": "Snowy boulder"
+    },
+    {
+      "id": "log-11",
+      "kind": "checkpoint",
+      "x": 4,
+      "y": 12,
+      "rot": 4,
+      "name": "Fallen pine"
+    },
+    {
+      "id": "ice-12",
+      "kind": "checkpoint",
+      "x": 10,
+      "y": 12,
+      "rot": 4,
+      "name": "Ice spikes"
+    },
+    {
+      "id": "pier-1",
+      "kind": "checkpoint",
+      "x": 9,
+      "y": 2,
+      "rot": 4,
+      "name": "Gate post"
+    },
+    {
+      "id": "gate-1a",
+      "kind": "light",
+      "x": 9,
+      "y": 0,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "gate-1b",
+      "kind": "light",
+      "x": 9,
+      "y": 4,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "pier-2",
+      "kind": "checkpoint",
+      "x": 8,
+      "y": 7,
+      "rot": 4,
+      "name": "Gate post"
+    },
+    {
+      "id": "gate-2a",
+      "kind": "light",
+      "x": 8,
+      "y": 5,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "gate-2b",
+      "kind": "light",
+      "x": 8,
+      "y": 9,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "pier-3",
+      "kind": "checkpoint",
+      "x": 9,
+      "y": 12,
+      "rot": 4,
+      "name": "Gate post"
+    },
+    {
+      "id": "gate-3a",
+      "kind": "light",
+      "x": 9,
+      "y": 10,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "gate-3b",
+      "kind": "light",
+      "x": 9,
+      "y": 14,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "pier-4",
+      "kind": "checkpoint",
+      "x": 12,
+      "y": 12,
+      "rot": 4,
+      "name": "Gate post"
+    },
+    {
+      "id": "gate-4a",
+      "kind": "light",
+      "x": 12,
+      "y": 10,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "gate-4b",
+      "kind": "light",
+      "x": 12,
+      "y": 14,
+      "rot": 4,
+      "name": "Gate lamp",
+      "on": false
+    },
+    {
+      "id": "gem-1",
+      "kind": "crystal",
+      "x": 5,
+      "y": 1,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-2",
+      "kind": "crystal",
+      "x": 12,
+      "y": 3,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-3",
+      "kind": "crystal",
+      "x": 14,
+      "y": 5,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-4",
+      "kind": "crystal",
+      "x": 11,
+      "y": 8,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-5",
+      "kind": "crystal",
+      "x": 6,
+      "y": 6,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-6",
+      "kind": "crystal",
+      "x": 2,
+      "y": 8,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-7",
+      "kind": "crystal",
+      "x": 1,
+      "y": 9,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-8",
+      "kind": "crystal",
+      "x": 5,
+      "y": 13,
+      "rot": 4,
+      "name": "Ice crystal"
+    },
+    {
+      "id": "gem-9",
+      "kind": "crystal",
+      "x": 10,
+      "y": 11,
+      "rot": 4,
+      "name": "Ice crystal"
     }
   ],
-  "category": "room",
-  "avatar": "skipper"
+  "category": "game"
 }
