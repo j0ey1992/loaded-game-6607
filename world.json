@@ -2,13 +2,13 @@
   "format": "loaded-studio/1",
   "title": "Moonlight Bobsleigh",
   "slug": "moonlight-bobsleigh",
-  "description": "Dodge the ice and ride past the lit lamps. Steer with W and S, or tap the ice where you want to go.",
+  "description": "Steer round everything red and pass on the side of the lit lamp. Use the arrow keys, or tap the two big arrow buttons.",
   "mode": "custom",
   "seconds": 150,
   "points": 50,
   "palette": "midnight",
   "surface": "marble",
-  "skyline": true,
+  "skyline": false,
   "rows": [
     "xxxxxxxxx5xxxxxx",
     "6666555555544444",
@@ -24,120 +24,186 @@
     "2222221111000000",
     "2222221111000000",
     "2222221111000000",
-    "xxxxxxxxx1xx0xxx"
+    "222222xxx1xx0xxx",
+    "222222xxxxxxxxxx"
   ],
   "objects": [
     {
       "id": "start",
       "kind": "spawn",
-      "x": 1,
+      "x": 0,
       "y": 2,
       "rot": 4,
       "name": "Start"
     },
     {
       "id": "rock-1",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 5,
       "y": 2,
       "rot": 4,
-      "name": "Snowy boulder"
+      "name": "Snowy boulder",
+      "model": "rock",
+      "width": 1,
+      "depth": 1,
+      "height": 1.1,
+      "solid": false
     },
     {
-      "id": "ice-2",
-      "kind": "checkpoint",
+      "id": "fence-2",
+      "kind": "model",
       "x": 7,
       "y": 3,
       "rot": 4,
-      "name": "Ice spikes"
+      "name": "Broken fence",
+      "model": "fence",
+      "width": 1,
+      "depth": 1,
+      "height": 1.0,
+      "solid": false
     },
     {
       "id": "log-3",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 13,
-      "y": 4,
-      "rot": 4,
-      "name": "Fallen pine"
+      "y": 5,
+      "rot": 2,
+      "name": "Fallen pine",
+      "model": "log",
+      "width": 1,
+      "depth": 1,
+      "height": 0.8,
+      "solid": false
     },
     {
-      "id": "ice-4",
-      "kind": "checkpoint",
+      "id": "fence-4",
+      "kind": "model",
       "x": 15,
       "y": 4,
-      "rot": 4,
-      "name": "Ice spikes"
+      "rot": 6,
+      "name": "Broken fence",
+      "model": "fence",
+      "width": 1,
+      "depth": 1,
+      "height": 1.0,
+      "solid": false
     },
     {
       "id": "rock-5",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 11,
       "y": 7,
-      "rot": 4,
-      "name": "Snowy boulder"
+      "rot": 2,
+      "name": "Snowy boulder",
+      "model": "rock",
+      "width": 1,
+      "depth": 1,
+      "height": 1.1,
+      "solid": false
     },
     {
-      "id": "ice-6",
-      "kind": "checkpoint",
+      "id": "fence-6",
+      "kind": "model",
       "x": 11,
       "y": 6,
-      "rot": 4,
-      "name": "Ice spikes"
+      "rot": 2,
+      "name": "Broken fence",
+      "model": "fence",
+      "width": 1,
+      "depth": 1,
+      "height": 1.0,
+      "solid": false
     },
     {
       "id": "log-7",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 4,
       "y": 8,
       "rot": 4,
-      "name": "Fallen pine"
+      "name": "Fallen pine",
+      "model": "log",
+      "width": 1,
+      "depth": 1,
+      "height": 0.8,
+      "solid": false
     },
     {
       "id": "rock-8",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 4,
       "y": 6,
-      "rot": 4,
-      "name": "Snowy boulder"
+      "rot": 6,
+      "name": "Snowy boulder",
+      "model": "rock",
+      "width": 1,
+      "depth": 1,
+      "height": 1.1,
+      "solid": false
     },
     {
-      "id": "ice-9",
-      "kind": "checkpoint",
+      "id": "fence-9",
+      "kind": "model",
       "x": 0,
       "y": 9,
       "rot": 4,
-      "name": "Ice spikes"
+      "name": "Broken fence",
+      "model": "fence",
+      "width": 1,
+      "depth": 1,
+      "height": 1.0,
+      "solid": false
     },
     {
       "id": "rock-10",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 2,
       "y": 10,
-      "rot": 4,
-      "name": "Snowy boulder"
+      "rot": 0,
+      "name": "Snowy boulder",
+      "model": "rock",
+      "width": 1,
+      "depth": 1,
+      "height": 1.1,
+      "solid": false
     },
     {
       "id": "log-11",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 4,
       "y": 12,
       "rot": 4,
-      "name": "Fallen pine"
+      "name": "Fallen pine",
+      "model": "log",
+      "width": 1,
+      "depth": 1,
+      "height": 0.8,
+      "solid": false
     },
     {
-      "id": "ice-12",
-      "kind": "checkpoint",
+      "id": "fence-12",
+      "kind": "model",
       "x": 10,
       "y": 12,
-      "rot": 4,
-      "name": "Ice spikes"
+      "rot": 0,
+      "name": "Broken fence",
+      "model": "fence",
+      "width": 1,
+      "depth": 1,
+      "height": 1.0,
+      "solid": false
     },
     {
       "id": "pier-1",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 9,
       "y": 2,
       "rot": 4,
-      "name": "Gate post"
+      "name": "Gate post",
+      "model": "pier",
+      "width": 1,
+      "depth": 1,
+      "height": 1.35,
+      "solid": false
     },
     {
       "id": "gate-1a",
@@ -159,11 +225,16 @@
     },
     {
       "id": "pier-2",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 8,
       "y": 7,
       "rot": 4,
-      "name": "Gate post"
+      "name": "Gate post",
+      "model": "pier",
+      "width": 1,
+      "depth": 1,
+      "height": 1.35,
+      "solid": false
     },
     {
       "id": "gate-2a",
@@ -185,11 +256,16 @@
     },
     {
       "id": "pier-3",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 9,
       "y": 12,
       "rot": 4,
-      "name": "Gate post"
+      "name": "Gate post",
+      "model": "pier",
+      "width": 1,
+      "depth": 1,
+      "height": 1.35,
+      "solid": false
     },
     {
       "id": "gate-3a",
@@ -211,11 +287,16 @@
     },
     {
       "id": "pier-4",
-      "kind": "checkpoint",
+      "kind": "model",
       "x": 12,
       "y": 12,
       "rot": 4,
-      "name": "Gate post"
+      "name": "Gate post",
+      "model": "pier",
+      "width": 1,
+      "depth": 1,
+      "height": 1.35,
+      "solid": false
     },
     {
       "id": "gate-4a",
@@ -306,7 +387,35 @@
       "y": 11,
       "rot": 4,
       "name": "Ice crystal"
+    },
+    {
+      "id": "steer-up",
+      "kind": "model",
+      "x": 0,
+      "y": 14,
+      "rot": 4,
+      "name": "Steer up",
+      "model": "arrow-up",
+      "width": 3,
+      "depth": 2,
+      "height": 0.55,
+      "solid": true
+    },
+    {
+      "id": "steer-down",
+      "kind": "model",
+      "x": 3,
+      "y": 14,
+      "rot": 4,
+      "name": "Steer down",
+      "model": "arrow-down",
+      "width": 3,
+      "depth": 2,
+      "height": 0.55,
+      "solid": true
     }
   ],
-  "category": "game"
+  "category": "game",
+  "avatar": "sled",
+  "shell": "room"
 }

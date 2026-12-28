@@ -1,7 +1,7 @@
 """Writes world.json: the run, its lamps, crystals and obstacles.  python3 source/layout.py [--plain]"""
 import json, sys, os
 plain = '--plain' in sys.argv
-W, D = 16, 15
+W, D = 16, 16
 g = [['x'] * W for _ in range(D)]
 def put(x, y, l): g[y][x] = str(l)
 # Upper straight (to the right), bend, middle straight (to the left), bend, last straight (to the right)
@@ -15,17 +15,19 @@ for k in range(3):
     for y in (4, 5): put(13 + k, y, 4)
     for y in (9, 10): put(k, y, 2)
 O = []
+for x in range(6):
+    for y in (14, 15): put(x, y, 2)  # the snow shelf with the two steering buttons
 def add(id, kind, x, y, name, rot=4, **k): O.append(dict(id=id, kind=kind, x=x, y=y, rot=rot, name=name, **k))
-add('start', 'spawn', 1, 2, 'Start')
-MODEL = {'ice': ('Ice spikes', 1.0), 'rock': ('Snowy boulder', .85), 'log': ('Fallen pine', .8), 'pier': ('Gate post', 1.35)}
+add('start', 'spawn', 0, 2, 'Start')  # the sled itself waits one tile further, in front of the pad
+MODEL = {'fence': ('Broken fence', 1.0), 'rock': ('Snowy boulder', 1.1), 'log': ('Fallen pine', .8), 'pier': ('Gate post', 1.35)}
 def block(kind, x, y, n, rot=4):
     name, h = MODEL[kind]
     if plain: add(f'{kind}-{n}', 'checkpoint', x, y, name)
     else: add(f'{kind}-{n}', 'model', x, y, name, rot, model=kind, width=1, depth=1, height=h, solid=False)
 for n, (kind, x, y, rot) in enumerate([
-    ('rock', 5, 2, 4), ('ice', 7, 3, 4), ('log', 13, 4, 2), ('ice', 15, 4, 6),
-    ('rock', 11, 7, 2), ('ice', 11, 6, 2), ('log', 4, 8, 4), ('rock', 4, 6, 6), ('ice', 0, 9, 4), ('rock', 2, 10, 0),
-    ('log', 4, 12, 4), ('ice', 10, 12, 0)], 1): block(kind, x, y, n, rot)
+    ('rock', 5, 2, 4), ('fence', 7, 3, 4), ('log', 13, 5, 2), ('fence', 15, 4, 6),
+    ('rock', 11, 7, 2), ('fence', 11, 6, 2), ('log', 4, 8, 4), ('rock', 4, 6, 6), ('fence', 0, 9, 4), ('rock', 2, 10, 0),
+    ('log', 4, 12, 4), ('fence', 10, 12, 0)], 1): block(kind, x, y, n, rot)
 for n, (x, y) in enumerate([(9, 2), (8, 7), (9, 12), (12, 12)], 1):
     block('pier', x, y, n)
     l = int(g[y][x])
@@ -42,7 +44,7 @@ def way(x, y):
     if 6 <= y <= 8 and x > y - 6: return -1, 0
     if x <= 2 and y < 13 - x: return 0, 1
     return 1, 0
-ice = lambda x, y: 0 <= x < W and 0 <= y < D and g[y][x] != 'x' and y not in (0, 14) and not (y in (4, 5) and x < 13) and not (y in (9, 10) and x > 2)
+ice = lambda x, y: 0 <= x < W and 0 <= y < D and g[y][x] != 'x' and y not in (0, 14, 15) and not (y in (4, 5) and x < 13) and not (y in (9, 10) and x > 2)
 for sides in product((0, 2), repeat=4):
     shut = bad | {(x, y + 2 - s) for (x, y), s in zip(gates, sides)}
     def nexts(p):
@@ -56,8 +58,11 @@ for sides in product((0, 2), repeat=4):
         good |= more
     print('trap at', set(seen) - good, sides) if set(seen) - good else None
     assert good
+if not plain:
+    add('steer-up', 'model', 0, 14, 'Steer up', model='arrow-up', width=3, depth=2, height=.55, solid=True)
+    add('steer-down', 'model', 3, 14, 'Steer down', model='arrow-down', width=3, depth=2, height=.55, solid=True)
 w = dict(format='loaded-studio/1', title='Moonlight Bobsleigh', slug='moonlight-bobsleigh',
-         description='Dodge the ice and ride past the lit lamps. Steer with W and S, or tap the ice where you want to go.',
+         description='Steer round everything red and pass on the side of the lit lamp. Use the arrow keys, or tap the two big arrow buttons.',
          mode='custom', seconds=150, points=50, palette='midnight', surface='marble', skyline=plain,
          rows=[''.join(r) for r in g], objects=O, category='game')
 if not plain:
